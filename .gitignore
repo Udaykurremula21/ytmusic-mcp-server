@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+.venv/
+
+# Sensitive YouTube Music auth & cookies (NEVER commit these)
+browser.json
+auth_setup.py
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
